@@ -2,8 +2,8 @@
 # URL: https://raw.githubusercontent.com/666OS/rules/release/mihomo/domain/Proxy.txt
 # NAME: Proxy
 # AUTHOR: YYDS666
-# UPDATED: 2026-11-28 08:46:32
-# TOTAL: 27522
+# UPDATED: 2026-11-30 07:25:46
+# TOTAL: 27564
 +.000webhost.com
 +.01.org
 +.02weqj32.com
@@ -4485,6 +4485,7 @@
 +.bravoteens.com
 +.bravotube.net
 +.bravotube.tv
++.bravotv.com
 +.brawlstars.com
 +.brawlstarsgame.com
 +.brazilpartneruniversity.com
@@ -4801,6 +4802,7 @@
 +.cabletvdirectv.com
 +.cachefly.com
 +.cachefly.net
++.cachix.org
 +.cactusvpn.com
 +.cad-mep.com
 +.cadcamsystemsinc.com
@@ -5702,6 +5704,7 @@
 +.cna.com.tw
 +.cnbbnews.wordpress.com
 +.cnbc.com
++.cnbccouncils.com
 +.cnbcfm.com
 +.cnbeta.com
 +.cnbeta.com.tw
@@ -8582,6 +8585,7 @@
 +.fantom.foundation
 +.fantom.network
 +.fantv.hk
++.fanza.jp
 +.fap-xxx.com
 +.fap18.net
 +.fap666.com
@@ -8637,10 +8641,12 @@
 +.fastlane.ci
 +.fastlane.tools
 +.fastly-edge.com
++.fastly-insights.com
 +.fastly-terrarium.com
 +.fastly.com
 +.fastly.io
 +.fastly.net
++.fastlydns.net
 +.fastlylabs.com
 +.fastlylb.net
 +.fastpic.ru
@@ -8703,6 +8709,7 @@
 +.fc2ppv.tv
 +.fcacebook.com
 +.fcaebook.com
++.fce.gg
 +.fcebook.com
 +.fcebookk.com
 +.fcfacebook.com
@@ -9029,6 +9036,7 @@
 +.fnmt.es
 +.foampositeshoes.com
 +.fochk.org
++.focusfeatures.com
 +.focustaiwan.tw
 +.fofg.org
 +.foftolia.com
@@ -9801,6 +9809,7 @@
 +.gemfury.com
 +.gemini.com
 +.gemini.google.com
++.gemma.ai
 +.gen.lib.rus.ec
 +.genbank.ru
 +.gencraft.com
@@ -10790,6 +10799,7 @@
 +.hayabusa.media
 +.hayday.com
 +.haydaygame.com
++.hayu.com
 +.hayya.ae
 +.hbabit.com
 +.hbfile.net
@@ -11234,6 +11244,7 @@
 +.hkporn.net
 +.hkreadingcity.net
 +.hkreporter.com
++.hkt
 +.hkt-enterprise.com
 +.hkt-eye.com
 +.hkt.com
@@ -12158,6 +12169,7 @@
 +.ilife.wang
 +.illawarramercury.com.au
 +.illgames.jp
++.illumination.com
 +.illusion111.com
 +.illusionas.com
 +.illusionchn.com
@@ -14896,12 +14908,14 @@
 +.megacamz.com
 +.megaeth.com
 +.megafilmporno.com
++.megafon.cloud
 +.megafon.com
 +.megafon.ru
 +.megafonpro.ru
 +.megalodon.jp
 +.megamon.co.kr
 +.megapay.nz
++.megapbx.ru
 +.megaphone.fm
 +.megapornfreehd.com
 +.megaporno.com.br
@@ -14909,6 +14923,7 @@
 +.megaproxy.com
 +.megas4.com
 +.megasrv.de
++.megatech-it.ru
 +.megatitsminka.com
 +.megogo.net
 +.megurineluka.com
@@ -15002,6 +15017,7 @@
 +.mgo.com
 +.mgoon.com
 +.mgstage.com
++.mgts.ru
 +.mh4u.org
 +.mhcb.ru
 +.mhcbr.ru
@@ -15571,6 +15587,7 @@
 +.mobile01.com
 +.mobilefacebook.com
 +.mobileicq.com
++.mobileid.ru
 +.mobileinternational.com
 +.mobilemarketo.com
 +.mobileme.dk
@@ -15913,7 +15930,6 @@
 +.msk.kitazawa.me
 +.msn.com
 +.msn.net
-+.msnbc.com
 +.msnewskids.com
 +.msnewskids.net
 +.msnewskids.org
@@ -15967,6 +15983,7 @@
 +.mullvad.net
 +.mult34.com
 +.multicurrencycashpassport.com
++.multifon.ru
 +.multiply.com
 +.multiplydiversity.com
 +.multporn.net
@@ -16315,8 +16332,11 @@
 +.nbcolympics.com
 +.nbcsports.com
 +.nbcudigitaladops.com
++.nbcumv.com
 +.nbcuni.com
++.nbcunicareers.com
 +.nbcuniversal.com
++.nbcuniversalprivacy.com
 +.nbdh15.buzz
 +.nbys.tv
 +.nbys1.tv
@@ -17199,6 +17219,7 @@
 +.o3o.ca
 +.o3t.ru
 +.o3team.ru
++.o7.com
 +.oaistatic.com
 +.oaistatsig.com
 +.oaiusercontent.com
@@ -17404,6 +17425,7 @@
 +.onion.ly
 +.onionshare.org
 +.onkakao.net
++.onlime.ru
 +.online-deals.net
 +.online-instagram.com
 +.onlineapplestore.com
@@ -17950,6 +17972,7 @@
 +.pbxes.org
 +.pc.com
 +.pca.st
++.pccw
 +.pccw.com
 +.pccwglobal.com
 +.pccwsolutions.com
@@ -19545,6 +19568,7 @@
 +.renyurenquan.org
 +.renzhe.cloud
 +.repe21.com
++.replit.com
 +.repo.new
 +.report-megafon.ru
 +.repotama.com
@@ -19719,6 +19743,7 @@
 +.roshy.tv
 +.rossiyasegodnya.com
 +.rostaxi.org
++.rostelecom-rb.ru
 +.rostelecom.ru
 +.rou.video
 +.roudao6.buzz
@@ -21183,6 +21208,7 @@
 +.spb.com
 +.spbexchange.ru
 +.spcc-sp.com
++.spd-mgts.ru
 +.speakerdeck.com
 +.spearhead.kr
 +.spectraltube.com
@@ -22018,6 +22044,7 @@
 +.telekom.com
 +.telekom.de
 +.telemetry.microsoft.com
++.telemundo.com
 +.telerik.com
 +.telesco.pe
 +.telesec.de
@@ -22609,6 +22636,7 @@
 +.torrentprivacy.com
 +.torrenty.org
 +.torrindex.net
++.tortoisegit.org
 +.tortoisesvn.net
 +.torvpn.com
 +.tospo-keiba.jp
@@ -23087,6 +23115,7 @@
 +.udnfunlife.com
 +.udomain.hk
 +.udtrucksmeena.com
++.udxfpp.com
 +.ueberamazon.de
 +.uflash.tv
 +.uforadio.com.tw
@@ -23162,11 +23191,18 @@
 +.united.ru
 +.unity.com
 +.unity3d.com
++.universalbeijingresort.com
++.universalhorrorunleashed.com
++.universalkidsresort.com
 +.universalorlando.com
++.universalpictures.co.uk
 +.universalpictures.com
++.universalpicturesathome.com
 +.universalpicturesinternational.com
++.universalproductsexperiences.com
 +.universalscalablefirmware.org
 +.universalstudioshollywood.com
++.universalukproject.co.uk
 +.universitypressscholarship.com
 +.unknownspace.org
 +.unkoscene.com
@@ -23194,6 +23230,7 @@
 +.upfrontcfd.com
 +.upfrontfea.com
 +.upghsbc.com
++.uphe.com
 +.upholdjustice.org
 +.upjav.cc
 +.uplay-istrip.com
@@ -23245,6 +23282,7 @@
 +.usersdrive.com
 +.usertrust.com
 +.usfk.mil
++.usj.co.jp
 +.usma.edu
 +.usno.navy.mil
 +.usocial.pro
@@ -23858,6 +23896,7 @@
 +.viu.tv
 +.vivaldi.com
 +.vivaxnxx.com
++.vivox.com
 +.vivthomas.com
 +.vixen.com
 +.vixengroup.com
@@ -25208,6 +25247,7 @@
 +.xn--d1abkf4ap.fun
 +.xn--d1acpjx3f.xn--p1ai
 +.xn--d4ty0ojsqzfd.com
++.xn--e1aapchhekkk.xn--p1ai
 +.xn--e1adjldbbpv.xn--90ais
 +.xn--e1aigb.xn--p1ai
 +.xn--fiq80y.hk
@@ -26520,6 +26560,7 @@ assets2.xboxlive.com
 atchinese.com
 audio-ak-spotify-com.akamaized.net
 audio4-ak-spotify-com.akamaized.net
+aurora-customization-usw2.lithium.com
 avatargarenanow-a.akamaihd.net
 az416426.vo.msecnd.net
 az668014.vo.msecnd.net
@@ -26609,6 +26650,7 @@ copilot.microsoft.com
 copilotprodattachments.blob.core.windows.net
 cos-moe.com
 cosplayjav.pl
+courses.myecnu.org
 cp4.cloudflare.com
 cq99.us
 crl.microsoft.com
