@@ -2,7 +2,7 @@
 # URL: https://raw.githubusercontent.com/666OS/rules/release/mihomo/domain/Download.txt
 # NAME: Download
 # AUTHOR: YYDS666
-# UPDATED: 2026-11-30 07:25:46
+# UPDATED: 2026-12-02 22:41:52
 # TOTAL: 192
 +.52pt.site
 +.acg.rip
