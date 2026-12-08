@@ -2,7 +2,7 @@
 # URL: https://raw.githubusercontent.com/666OS/rules/release/mihomo/domain/Proxy.txt
 # NAME: Proxy
 # AUTHOR: YYDS666
-# UPDATED: 2026-12-06 07:33:05
+# UPDATED: 2026-12-08 13:53:16
 # TOTAL: 27570
 +.000webhost.com
 +.01.org
