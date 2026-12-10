@@ -2,7 +2,7 @@
 # URL: https://raw.githubusercontent.com/666OS/rules/release/mihomo/domain/Telegram.txt
 # NAME: Telegram
 # AUTHOR: YYDS666
-# UPDATED: 2026-12-08 13:53:10
+# UPDATED: 2026-12-10 15:14:07
 # TOTAL: 36
 +.ayugram.one
 +.cdn-telegram.org

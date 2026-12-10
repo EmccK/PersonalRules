@@ -2,7 +2,7 @@
 # URL: https://raw.githubusercontent.com/666OS/rules/release/mihomo/domain/Netflix.txt
 # NAME: Netflix
 # AUTHOR: YYDS666
-# UPDATED: 2026-12-08 13:51:17
+# UPDATED: 2026-12-10 15:14:04
 # TOTAL: 24
 +.fast.com
 +.netflix.ca
