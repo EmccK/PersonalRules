@@ -2,7 +2,7 @@
 # URL: https://raw.githubusercontent.com/666OS/rules/release/mihomo/ip/China.txt
 # NAME: China
 # AUTHOR: YYDS666
-# UPDATED: 2026-12-10 15:13:54
+# UPDATED: 2026-12-12 17:00:24
 # TOTAL: 5404
 1.1.8.0/24
 1.116.0.0/15
