@@ -163,7 +163,15 @@ proxy-groups:
   - name: 手动选择
     type: select
     include-all: true
-    filter: ^(?!.*(DIRECT|直接连接|群|邀请|返利|循环|官网|客服|网站|网址|获取|订阅|流量|到期|机场|下次|版本|官址|备用|过期|已用|联系|邮箱|工单|贩卖|通知|倒卖|防止|国内|地址|频道|无法|说明|使用|提示|特别|访问|支持|教程|关注|更新|作者|加入|USE|USED|TOTAL|EXPIRE|EMAIL|Panel|Channel|Author)).*
+    filter: ^(?!.*(DIRECT|直接连接|群|邀请|返利|循环|官网|客服|网站|网址|获取|订阅|流量|到期|重置|机场|下次|版本|官址|备用|过期|已用|联系|邮箱|工单|贩卖|通知|倒卖|防止|国内|地址|频道|无法|说明|使用|提示|特别|访问|支持|教程|关注|更新|作者|加入|USE|USED|TOTAL|EXPIRE|EMAIL|Panel|Channel|Author)).*
+
+  # 统一汇总流量和到期信息节点；无匹配节点时保留 DIRECT 兜底，避免没有搬瓦工的配置报错
+  - name: 流量信息
+    type: select
+    include-all: true
+    filter: (?i)(剩余|到期|流量重置|Traffic|Expire)
+    proxies:
+      - DIRECT
 
   - name: 故障转移
     type: fallback

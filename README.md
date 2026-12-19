@@ -5,6 +5,7 @@
 ## 文件说明
 
 - `clash/override.yaml`：Mihomo 覆写配置，包含策略组、规则引用、TUN 和 DNS 防泄漏配置
+- `clash/traffic-info.js`：Sub-Store 可选脚本，按需查询搬瓦工 KiwiVM 流量并写入 `流量信息` 策略组
 - `clash/direct.yaml`：个人直连规则
 - `clash/proxy.yaml`：个人代理规则
 - `clash/claude.yaml`：个人 Claude 代理规则
@@ -20,6 +21,12 @@ Mihomo 覆写配置：
 
 ```text
 https://raw.githubusercontent.com/EmccK/PersonalRules/refs/heads/main/clash/override.yaml
+```
+
+搬瓦工流量信息脚本（可选，放在 `override.yaml` 之后执行；未传 `veid` / `api_key` 时自动跳过，密钥仅配置在 Sub-Store 参数中）：
+
+```text
+https://raw.githubusercontent.com/EmccK/PersonalRules/refs/heads/main/clash/traffic-info.js#veid=YOUR_VEID&api_key=YOUR_API_KEY&noCache
 ```
 
 同步规则：

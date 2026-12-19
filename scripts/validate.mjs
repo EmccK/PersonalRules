@@ -39,7 +39,7 @@ for (const file of await collectRuleTextFiles('mihomo/ip')) {
 
 await validateJson('package.json')
 
-for (const file of ['scripts/sync-rules.mjs', 'scripts/validate.mjs', 'sing-box/transform.js']) {
+for (const file of ['clash/traffic-info.js', 'scripts/sync-rules.mjs', 'scripts/validate.mjs', 'sing-box/transform.js']) {
   await checkJavaScript(file)
 }
 
