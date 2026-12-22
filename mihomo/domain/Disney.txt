@@ -2,7 +2,7 @@
 # URL: https://raw.githubusercontent.com/666OS/rules/release/mihomo/domain/Disney.txt
 # NAME: Disney
 # AUTHOR: YYDS666
-# UPDATED: 2026-12-20 04:41:30
+# UPDATED: 2026-12-22 07:54:33
 # TOTAL: 222
 +.112263.com
 +.20thcenturystudios.com
