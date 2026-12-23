@@ -2,7 +2,7 @@
 # URL: https://raw.githubusercontent.com/666OS/rules/release/mihomo/ip/Netflix.txt
 # NAME: Netflix
 # AUTHOR: YYDS666
-# UPDATED: 2026-12-22 07:54:22
+# UPDATED: 2026-12-24 06:23:57
 # TOTAL: 122
 108.175.32.0/20
 185.2.220.0/22
