@@ -2,8 +2,8 @@
 # URL: https://raw.githubusercontent.com/666OS/rules/release/mihomo/domain/Proxy.txt
 # NAME: Proxy
 # AUTHOR: YYDS666
-# UPDATED: 2026-12-26 06:15:36
-# TOTAL: 28352
+# UPDATED: 2026-12-28 05:40:19
+# TOTAL: 28438
 +.000webhost.com
 +.01.org
 +.02weqj32.com
@@ -1863,6 +1863,7 @@
 +.annas-archive.gl
 +.annas-archive.org
 +.annas-archive.pk
++.anntw.com
 +.annualpelvicexam.com
 +.annualreviews.org
 +.anobii.com
@@ -2380,6 +2381,7 @@
 +.aranzadi.es
 +.arc.net
 +.arcadewank.com
++.arcane.com
 +.arcgis.com
 +.arcgisonline.com
 +.architectural-cadcam.com
@@ -2501,6 +2503,7 @@
 +.asianxxxvideos.cc
 +.asiaone.com
 +.asiasociety.org
++.asiatimes.com
 +.asjmapihost.cc
 +.ask.com
 +.askfacebook.net
@@ -3132,6 +3135,7 @@
 +.bandag.cc
 +.bandag.com
 +.bandcamp.com
++.bandletale.com
 +.bandpage.com
 +.bandwagonhost.com
 +.bang-dream.com
@@ -3281,7 +3285,9 @@
 +.bdsmtv.cc
 +.bearteach.com
 +.beascoremodel.com
++.beastgames.com
 +.beastiegals.com
++.beastphilanthropy.org
 +.beastysexlinks.com
 +.beastythumbs.com
 +.beatbd.com
@@ -3843,6 +3849,7 @@
 +.binance.vision
 +.binanceapi.com
 +.binancecnt.com
++.binancefuture.com
 +.binanceru.net
 +.binancezh.be
 +.binancezh.biz
@@ -4582,6 +4589,7 @@
 +.boldgrid.com
 +.bolehvpn.net
 +.bollywoodlife.com
++.bolt.new
 +.boltdns.net
 +.bondagecomixxx.net
 +.bondagesex-xxx.com
@@ -4891,6 +4899,7 @@
 +.bunny.net
 +.bunnycdn.com
 +.bunnylust.com
++.bunshun.jp
 +.burningcamel.com
 +.burstly.net
 +.burstlyrewards.com
@@ -5394,6 +5403,7 @@
 +.cdnmhws.cc
 +.cdnmhwscc.vip
 +.cdnpure.com
++.cdns.com.tw
 +.cdnuc.vip
 +.cdnvideo.ru
 +.cdnvideohub.com
@@ -5600,9 +5610,11 @@
 +.chess.com
 +.chesscomfiles.com
 +.chhongbi.org
++.chiangraitimes.com
 +.chianxv.buzz
 +.chibabank.co.jp
 +.chibakogyo-bank.co.jp
++.chibanippo.co.jp
 +.chicagolandbmw.com
 +.chicksonblackdicks.com
 +.chickstagram.com
@@ -5701,6 +5713,7 @@
 +.chtf.org.tw
 +.chuangb15.xyz
 +.chubbypornonly.com
++.chugoku-np.co.jp
 +.chugokubank.co.jp
 +.chuneo.xyz
 +.chunja19.net
@@ -5997,6 +6010,7 @@
 +.cnet.com
 +.cnet.de
 +.cnetfrance.fr
++.cnews.com.tw
 +.cnivogue.com.au
 +.cnix-gov-cn.com
 +.cnn.com
@@ -6137,6 +6151,7 @@
 +.compass-system.com
 +.compass-systems.com
 +.compass.is
++.competetft.com
 +.compileheart.com
 +.componentkit.org
 +.compose-spec.io
@@ -6866,6 +6881,7 @@
 +.delltechnologies.com.cn
 +.delltechnologiescapital.com
 +.delltechnologiesworld.com
++.delta-dubbing.online
 +.deltacredit.ru
 +.deluxe.com.hk
 +.delvenetworks.com
@@ -7006,6 +7022,7 @@
 +.dialga.com
 +.dialogflow.com
 +.diamantewebcam.com
++.diamond.jp
 +.diamondgirls.co.uk
 +.diamondgirlstudio.com
 +.dianapost.com
@@ -8159,6 +8176,7 @@
 +.embs.org
 +.emc.com
 +.emcs.org
++.emea-competitiveops.com
 +.emerald.com
 +.emergingsolutions.com
 +.emojipedia.org
@@ -9081,6 +9099,7 @@
 +.feacbooke.com
 +.feacebook.com
 +.feanonlinear.com
++.feastables.com
 +.featurecam.com
 +.fecbbok.com
 +.fecbooc.com
@@ -10430,6 +10449,7 @@
 +.global.ssl.fastly.net
 +.globaledu.org
 +.globaljihad.net
++.globalnewstv.com.tw
 +.globalrescue.net
 +.globalriskregulator.com
 +.globalsecurity.org
@@ -10892,6 +10912,8 @@
 +.gopivotal.com
 +.gopivotal.net
 +.goporngate.com
++.goq.co.jp
++.goqsystem.com
 +.goragay.com
 +.gordonmoore.com
 +.goreforum.com
@@ -11061,6 +11083,7 @@
 +.gumroad.com
 +.gumtree.sg
 +.gunmabank.co.jp
++.gunosy.com
 +.gunsamerica.com
 +.guo.media
 +.guochantube.com
@@ -11536,6 +11559,7 @@
 +.hexdocs.pm
 +.hexieshe.com
 +.hexieshe.xyz
++.hextechmayhem.com
 +.hexxeh.net
 +.hey.boo
 +.heydoga.com
@@ -11687,6 +11711,7 @@
 +.hoes.com
 +.hoge.7jp.info
 +.hojemacau.com.mo
++.hokkaido-np.co.jp
 +.hokkoku.co.jp
 +.hokuetsubank.co.jp
 +.hokutobank.co.jp
@@ -12217,6 +12242,7 @@
 +.i-book.net
 +.i-cable.com
 +.i-cablecomm.com
++.i-meihua.com
 +.i-mobile.co.jp
 +.i-o-u.info
 +.i-scmp.com
@@ -13424,6 +13450,7 @@
 +.izatcloud.net
 +.izbank.ir
 +.izmirautodeskegitimleri.com
++.j-cast.com
 +.j.mp
 +.j2objc.org
 +.jabcomix.com
@@ -13626,6 +13653,7 @@
 +.jb.gg
 +.jb22.lol
 +.jbe-platform.com
++.jbpress.ismedia.jp
 +.jburl.top
 +.jc11.tw
 +.jcpenney.com
@@ -13936,6 +13964,7 @@
 +.kamkombank.ru
 +.kampalaexclusiveescorts.com
 +.kanald.com.tr
++.kanaloco.jp
 +.kanav.info
 +.kannewyork.com
 +.kanporno.com
@@ -14169,6 +14198,7 @@
 +.kktv.com.tw
 +.kktv.me
 +.klik.me
++.kling.ai
 +.kmdhyy.com
 +.kmeleonbrowser.org
 +.kmff17.com
@@ -14179,6 +14209,7 @@
 +.knoxemm.com
 +.koalaporn.com
 +.kobbeatssbydredk.com
++.kobe-np.co.jp
 +.kobe-pastel.com
 +.kobo.com
 +.kobobooks.com
@@ -14281,6 +14312,7 @@
 +.kyodoimages.jp
 +.kyodonews.jp
 +.kyodonews.net
++.kyoto-np.co.jp
 +.kyotobank.co.jp
 +.kyurem.com
 +.kzaobao.com
@@ -14733,6 +14765,9 @@
 +.lotcrap.com
 +.louisvuitton.cn
 +.louisvuitton.com
++.lovable.app
++.lovable.dev
++.lovableproject.com
 +.lovart.ai
 +.love-sextoys.co.uk
 +.love4porn.com
@@ -14804,6 +14839,7 @@
 +.luckysrv.de
 +.ludepress.com
 +.lululu.one
++.lunchly.com
 +.lunchwithpype.com
 +.luoli.info
 +.luotihg-tv.buzz
@@ -16408,6 +16444,9 @@
 +.mradx.net
 +.mray.club
 +.mrbdsm.com
++.mrbeast.store
++.mrbeastburger.com
++.mrbeastjobs.com
 +.mrchewsasianbeaver.com
 +.mrcong.com
 +.mrdeepfakes.com
@@ -17028,8 +17067,10 @@
 +.news.co.uk
 +.news.com.au
 +.news.ebc.net.tw
++.news.livedoor.com
 +.news.mt.co.kr
 +.news.net.au
++.news.ntv.co.jp
 +.news.seehua.com
 +.news.tvbs.com.tw
 +.news.ycombinator.com
@@ -17046,6 +17087,7 @@
 +.newsconcierge.com.au
 +.newscorp.com
 +.newscorpaustralia.com
++.newsdig.tbs.co.jp
 +.newsensations.com
 +.newsextv.com
 +.newsexwap.com
@@ -17059,6 +17101,7 @@
 +.newsmax.in
 +.newsmaxtv.com
 +.newsnowfox.com
++.newspicks.com
 +.newsprestigenetwork.com.au
 +.newsprinters.co.uk
 +.newssyndication.com
@@ -17183,6 +17226,7 @@
 +.niconico.com
 +.nicoseiga.jp
 +.nicovideo.jp
++.nifty.com
 +.night.livedoor.biz
 +.nightclub.eu
 +.nights.fun
@@ -17421,6 +17465,7 @@
 +.niosii.net
 +.nipbank.ru
 +.nirsoft.net
++.nishinippon.co.jp
 +.nishinipponbank.co.jp
 +.nist.gov
 +.nitter.cc
@@ -17901,6 +17946,7 @@
 +.okcoin.com
 +.okex.com
 +.okinawabank.co.jp
++.okinawatimes.co.jp
 +.okiwine.jp
 +.okk.tw
 +.okkisokuho.com
@@ -18852,6 +18898,7 @@
 +.pinterest.vn
 +.pinterestmail.com
 +.pintool.com
++.pinview.com.tw
 +.piratecams.com
 +.pirates-forum.org
 +.pirouvr.com
@@ -18943,6 +18990,8 @@
 +.playporngame.com
 +.playporngames.com
 +.playpornogames.com
++.playriftbound.com
++.playruneterra.com
 +.playsexgames.xxx
 +.playsexygame.com
 +.playshow.io
@@ -19488,6 +19537,7 @@
 +.presentation.new
 +.presentationzen.com
 +.president.ir
++.president.jp
 +.presidentlee.tw
 +.press.vin
 +.pressria.ru
@@ -20028,6 +20078,7 @@
 +.rcl07.xyz
 +.rclon.com
 +.rd.com
++.rdatasrv.net
 +.rdb.ru
 +.rdrom.ru
 +.rds-yes.buzz
@@ -20145,6 +20196,7 @@
 +.redditspace.com
 +.redditstatic.com
 +.redditstatus.com
++.reddituploads.com
 +.redfaptube.com
 +.redgifs.com
 +.redhat.com
@@ -20271,6 +20323,7 @@
 +.rferl.org
 +.rfi.fr
 +.rfi.my
++.rgmerch.io
 +.rgpub.io
 +.rhodeislandbmw.com
 +.rhyw.me
@@ -20283,19 +20336,25 @@
 +.rimg.com.tw
 +.rinvdh7.xyz
 +.riot-games.com
++.riot-store.co.kr
 +.riot.com
 +.riot.im
 +.riot.net
++.riotcdn.com
 +.riotcdn.net
++.riotesports.com
++.riotesportsdata.com
 +.riotforgegames.com
 +.riotgames.co.kr
 +.riotgames.com
 +.riotgames.info
++.riotgames.io
 +.riotgames.jp
 +.riotgames.net
 +.riotgames.tv
 +.riotpin.com
 +.riotpoints.com
++.riotsports.com
 +.ripple.com
 +.risextube.com
 +.ritter.vg
@@ -21166,6 +21225,7 @@
 +.sh-xuxingda.com
 +.sh83.xyz
 +.shadbase.com
++.shadcn.com
 +.shadeyouvpn.com
 +.shadowcomplex.com
 +.shadowlaunch.com
@@ -21545,6 +21605,7 @@
 +.slinginternational.com
 +.slobodnaevropa.mk
 +.slotbitches.com
++.slownews.com
 +.slutload.com
 +.slutmoonbeam.com
 +.sluts.xyz
@@ -21569,6 +21630,7 @@
 +.smartline.com.au
 +.smartmailcloud.com
 +.smartnastran.com
++.smartnews.com
 +.smartone.com
 +.smartoneholdings.com
 +.smartonerobotics.com
@@ -21697,6 +21759,7 @@
 +.sonematic.net
 +.sonemic.com
 +.songjianjun.com
++.songofnunu.com
 +.sonorousporn.com
 +.sony
 +.sony-africa.com
@@ -22570,6 +22633,7 @@
 +.taiwanncf.org.tw
 +.taiwannews.com.tw
 +.taiwansex.tw
++.taiwantimes.com.tw
 +.taiwantoday.tw
 +.taiwantt.org.tw
 +.tajimabank.co.jp
@@ -22617,6 +22681,7 @@
 +.target.vk.ru
 +.targetimg1.com
 +.tarkov.com
++.taronews.tw
 +.tasexy.com
 +.tasexy.top
 +.taste.com.au
@@ -22652,6 +22717,7 @@
 +.teacherfucksteens.com
 +.teachmyass.com
 +.teachparentstech.org
++.teamfighttactics.com
 +.teamneedforspeed.com
 +.teams.microsoft.com
 +.teamskeet.com
@@ -22748,6 +22814,7 @@
 +.tellapart.com
 +.tellme.pw
 +.tellmewhygame.com
++.tellstones.com
 +.temetube.xyz
 +.temp-mail.org
 +.templatemonster.com
@@ -22819,8 +22886,11 @@
 +.thai69.com
 +.thaichix.com
 +.thaicuties.com
++.thaiexaminer.com
 +.thaigirls.net
 +.thaigirls100.net
++.thaipbsworld.com
++.thaipublica.org
 +.thanksloyalty.com
 +.thawte.com
 +.thawte.de
@@ -22913,6 +22983,7 @@
 +.theleakbay.com
 +.thelegendarystarfy.com
 +.thelittleslush.com
++.themageseeker.com
 +.theman.in
 +.themarvelexperiencetour.com
 +.themathsfactor.com
@@ -22920,6 +22991,7 @@
 +.themercury.com.au
 +.themessengeradelaide.com.au
 +.themilfmovies.com
++.themostdangerousgames.com
 +.themoviedb.org
 +.thenationalpulse.com
 +.thenewgirlspooping.com
@@ -23250,6 +23322,7 @@
 +.tokenlon.im
 +.tokenplus.app
 +.tokyo-hot.com
++.tokyo-np.co.jp
 +.tokyo-porn-tube.com
 +.tokyo-sports.co.jp
 +.tokyo-tosho.net
@@ -23603,6 +23676,7 @@
 +.turbogvideos.com
 +.turbohide.com
 +.turbopages.org
++.turborepo.dev
 +.turborepo.org
 +.turbotax.com
 +.turkeyblocks.org
@@ -23740,6 +23814,7 @@
 +.twvid.com
 +.tx.me
 +.tx5254.com
++.txbiz.tv-tokyo.co.jp
 +.txcloud.net
 +.txdirectv.com
 +.txqzz34r.com
@@ -24062,6 +24137,9 @@
 +.v.gd
 +.v.ps
 +.v.recipes
++.v0.app
++.v0.com
++.v0.dev
 +.v2.help
 +.v2.hysteria.network
 +.v2ex.co
@@ -24084,6 +24162,7 @@
 +.vagrantup.com
 +.valeursactuelles.com
 +.valor.com.br
++.valorantesports.com
 +.valoreconomico.com.br
 +.valorinveste.com
 +.valorinveste.com.br
@@ -24238,13 +24317,17 @@
 +.veporn.com
 +.vepornhd.club
 +.veporno.net
++.vercel-analytics.com
 +.vercel-dns.com
++.vercel-insights.com
 +.vercel-status.com
++.vercel-storage.com
 +.vercel.app
 +.vercel.blog
 +.vercel.com
 +.vercel.dev
 +.vercel.events
++.vercel.link
 +.vercel.live
 +.vercel.pub
 +.vercel.sh
@@ -24779,6 +24862,7 @@
 +.voicettank.org
 +.vokevr.com
 +.vol.moe
++.volna.top
 +.volvo
 +.volvo-truck.nl
 +.volvo.ca
@@ -25488,6 +25572,7 @@
 +.wildeberris.ru
 +.wildfanny.com
 +.wildfreevideos.com
++.wildriftesports.com
 +.wildxxxhardcore.com
 +.wiley.com
 +.wiliberes.ru
@@ -25724,6 +25809,7 @@
 +.www.shadowsocks.com
 +.www.wan-press.org
 +.www.xicons.org
++.www3.nhk.or.jp
 +.www8-hp.com
 +.wwwapple.com
 +.wwwapple.net
