@@ -2,7 +2,7 @@
 # URL: https://raw.githubusercontent.com/666OS/rules/release/mihomo/domain/AI.txt
 # NAME: AI
 # AUTHOR: YYDS666
-# UPDATED: 2027-01-01 06:54:34
+# UPDATED: 2027-01-02 07:00:13
 # TOTAL: 351
 +.agentclientprotocol.com
 +.ai.com
